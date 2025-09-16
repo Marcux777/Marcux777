@@ -14,16 +14,6 @@
 ![Docker](https://img.shields.io/badge/docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-### 🚀 Projetos Destacados
-
-- **[Programação Competitiva](https://github.com/Marcux777/Programacao_Competitiva)**: Soluções para problemas de maratonas de programação
-- **[Problemas NP](https://github.com/Fear-Hungry/)**: Implementações de algoritmos para o problema clássico de otimização
-  - **[Caixeiro Viajante + Rust](https://github.com/Fear-Hungry/Genetic-Algorithms-for-the-Travelling-Salesman-Problem)**: Reprodução de Paper
-  - **[Caixeiro Viajante + Julia](https://github.com/Fear-Hungry/TSP-Julia)**: Solver utilizando Algoritmo Genetico.
-  - **[Job Shop Problem](https://github.com/Fear-Hungry/Job-Shop-Problem)**
-- **[Iniciação Cientifica](https://github.com/Mercado-Financeiro/IC-Marcus) (2024/2-2025/1)**
-
-
 ### 📚 Áreas de Interesse
 
 - Algoritmos de Otimização
