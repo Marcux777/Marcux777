@@ -7,6 +7,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcus-silva-85524a180/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Marcux777)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-6200-3781)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/marcux777)
 
 </div>
 
@@ -46,6 +47,14 @@
   </a>
   <a href="https://codeforces.com/profile/marcus777">
     <img src="https://codeforces-readme-stats.vercel.app/api/card?username=marcus777" width="420" />
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="https://www.kaggle.com/marcux777">
+    <img src="https://road-to-kaggle-grandmaster.vercel.app/api/simple/marcux777" width="420" />
   </a>
 </div>
 
