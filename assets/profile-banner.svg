@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Literally me — Marcux777</title>
+  <desc id="desc">A midnight blue banner with mint and lavender accents, connected nodes, and the words One and Only One.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101b2b" />
+      <stop offset="1" stop-color="#0b1220" />
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#7ee2c3" stop-opacity=".12" />
+      <stop offset="1" stop-color="#7ee2c3" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#7ee2c3" />
+      <stop offset="1" stop-color="#b8a5f5" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#8fa8c9" stroke-opacity=".05" />
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="280" rx="20" /></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="280" fill="url(#background)" />
+    <rect width="1200" height="280" fill="url(#grid)" />
+    <ellipse cx="960" cy="135" rx="320" ry="250" fill="url(#glow)" />
+    <path d="M0 279H1200" stroke="url(#accent)" stroke-width="3" opacity=".7" />
+    <text x="64" y="64" fill="#7ee2c3" font-family="ui-monospace, 'DejaVu Sans Mono', monospace" font-size="18" letter-spacing="3">&lt; marcux777 /&gt;</text>
+    <text x="60" y="148" fill="#f0f5fc" font-family="system-ui, 'DejaVu Sans', sans-serif" font-size="68" font-weight="700" letter-spacing="-2">Literally me.</text>
+    <rect x="64" y="181" width="42" height="3" rx="1.5" fill="url(#accent)" />
+    <text x="120" y="189" fill="#a6b6cc" font-family="ui-monospace, 'DejaVu Sans Mono', monospace" font-size="17" letter-spacing="3">ONE AND ONLY ONE</text>
+    <g fill="none" stroke="#7ee2c3" stroke-width="1.5">
+      <circle cx="954" cy="140" r="102" opacity=".09" />
+      <circle cx="954" cy="140" r="72" opacity=".09" />
+      <path d="M764 190L830 84L924 54L1022 91L1112 58M764 190L900 210L954 140L1022 91L1100 204M830 84L954 140L1112 58M900 210L1100 204M924 54L954 140L1100 204" stroke-opacity=".22" />
+      <path d="M764 190L830 84L954 140L1022 91L1100 204" stroke="url(#accent)" stroke-width="2.5" stroke-opacity=".8" />
+    </g>
+    <g fill="#0e1928" stroke="#7ee2c3" stroke-width="2">
+      <circle cx="764" cy="190" r="7" />
+      <circle cx="830" cy="84" r="7" />
+      <circle cx="924" cy="54" r="5" stroke-opacity=".5" />
+      <circle cx="900" cy="210" r="5" stroke-opacity=".5" />
+      <circle cx="1022" cy="91" r="7" stroke="#b8a5f5" />
+      <circle cx="1112" cy="58" r="5" stroke="#b8a5f5" stroke-opacity=".5" />
+      <circle cx="1100" cy="204" r="7" stroke="#b8a5f5" />
+    </g>
+    <circle cx="954" cy="140" r="18" fill="#7ee2c3" opacity=".08" />
+    <circle cx="954" cy="140" r="9" fill="#7ee2c3" />
+    <circle cx="954" cy="140" r="3" fill="#e0fff4" />
+  </g>
+</svg>
