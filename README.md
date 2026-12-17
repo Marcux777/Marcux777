@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Marcus Vinicius · Algorithms and software" />
+  <img src="./assets/profile-banner.svg?v=2" width="100%" alt="Marcus Vinicius · Algorithms and software" />
 </p>
 
 <p align="center">
