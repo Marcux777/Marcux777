@@ -7,18 +7,14 @@
   <a href="https://orcid.org/0009-0004-6200-3781"><img src="https://img.shields.io/badge/ORCID-162536?style=for-the-badge&amp;logo=orcid&amp;logoColor=7EE2C3" alt="ORCID" /></a>
 </p>
 
-I’m Marcus, a developer based in Brazil. I like problems where there are too many possible answers to try them all. How do you find a short route, choose what fits in a knapsack, or plan a crop rotation when next year’s weather is uncertain?
+<p align="center">
+  I enjoy competitive programming, especially graph problems and dynamic programming.<br />
+  I’m also interested in combinatorial optimization and machine learning.
+</p>
 
-I use **Python** to test ideas, **Rust** to build applications, and **C++** for competitive programming.
-
-## Selected projects
-
-| Project | What I work on |
-| :--- | :--- |
-| [**FieldShift Optimizer**](https://github.com/Marcux777/fieldshift-optimizer) | Comparing 576 crop rotation plans under different climate scenarios for the NASA Space Apps Challenge. I use a Python reference implementation to check the Rust API. |
-| [**MAI**](https://github.com/Marcux777/MAI) | Building a local ebook catalog in Rust. It identifies books by ISBN, fills in missing metadata and uses SQLite FTS5 for full-text search. |
-| [**GNN to Knapsack**](https://github.com/Marcux777/GNN_to_Knapsack) | Training graph neural networks on solutions from OR-Tools and testing how well they handle unfamiliar knapsack instances. |
-| [**Traveling Salesman**](https://github.com/Marcux777/Traveling-Salesman-Problem) | Exploring three ways to shorten a tour through a set of cities — genetic algorithms, ant colony optimization and k-opt local search. |
+<p align="center">
+  <code>C++</code> &nbsp; <code>Python</code> &nbsp; <code>Rust</code>
+</p>
 
 ## Competitions & practice
 
