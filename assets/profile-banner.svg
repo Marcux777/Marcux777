@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
-  <title id="title">Literally me — Marcux777</title>
-  <desc id="desc">A midnight blue banner with mint and lavender accents, connected nodes, and the words One and Only One.</desc>
+  <title id="title">Marcus Vinicius · Marcux777</title>
+  <desc id="desc">A midnight blue banner with mint and lavender accents, connected nodes, and a highlighted path through a graph.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#101b2b" />
@@ -25,9 +25,9 @@
     <ellipse cx="960" cy="135" rx="320" ry="250" fill="url(#glow)" />
     <path d="M0 279H1200" stroke="url(#accent)" stroke-width="3" opacity=".7" />
     <text x="64" y="64" fill="#7ee2c3" font-family="ui-monospace, 'DejaVu Sans Mono', monospace" font-size="18" letter-spacing="3">&lt; marcux777 /&gt;</text>
-    <text x="60" y="148" fill="#f0f5fc" font-family="system-ui, 'DejaVu Sans', sans-serif" font-size="68" font-weight="700" letter-spacing="-2">Literally me.</text>
+    <text x="60" y="148" fill="#f0f5fc" font-family="system-ui, 'DejaVu Sans', sans-serif" font-size="62" font-weight="700" letter-spacing="-2">Marcus Vinicius</text>
     <rect x="64" y="181" width="42" height="3" rx="1.5" fill="url(#accent)" />
-    <text x="120" y="189" fill="#a6b6cc" font-family="ui-monospace, 'DejaVu Sans Mono', monospace" font-size="17" letter-spacing="3">ONE AND ONLY ONE</text>
+    <text x="120" y="189" fill="#a6b6cc" font-family="ui-monospace, 'DejaVu Sans Mono', monospace" font-size="17" letter-spacing="2">ALGORITHMS &amp; SOFTWARE</text>
     <g fill="none" stroke="#7ee2c3" stroke-width="1.5">
       <circle cx="954" cy="140" r="102" opacity=".09" />
       <circle cx="954" cy="140" r="72" opacity=".09" />
