@@ -21,12 +21,12 @@
 <p align="center">
   <a href="https://atcoder.jp/users/Marcux777"><img src="https://img.shields.io/badge/AtCoder-162536?style=for-the-badge" alt="AtCoder profile" /></a>
   <a href="https://codeforces.com/profile/marcus777"><img src="https://img.shields.io/badge/Codeforces-162536?style=for-the-badge&amp;logo=codeforces&amp;logoColor=7EE2C3" alt="Codeforces profile" /></a>
-  <a href="https://www.kaggle.com/marcux777"><img src="https://road-to-kaggle-grandmaster.vercel.app/api/simple/marcux777" height="28" alt="Kaggle profile and rank" /></a>
+  <a href="https://www.kaggle.com/marcux777"><img src="https://road-to-kaggle-grandmaster.vercel.app/api/simple/marcux777" width="168" alt="Kaggle profile and rank" /></a>
   <a href="https://leetcode.com/u/Marcux777/"><img src="https://img.shields.io/badge/LeetCode-162536?style=for-the-badge&amp;logo=leetcode&amp;logoColor=7EE2C3" alt="LeetCode profile" /></a>
 </p>
 
 <p align="center">
-  <a href="https://codeforces.com/profile/marcus777"><img src="https://codeforces-readme-stats.vercel.app/api/card?username=marcus777&amp;theme=dark&amp;title_color=7ee2c3&amp;bg_color=171717&amp;force_username=true" width="360" alt="Codeforces statistics for marcus777" /></a>
+  <a href="https://codeforces.com/profile/marcus777"><img src="https://codeforces-readme-stats.vercel.app/api/card?username=marcus777&amp;theme=dark&amp;title_color=7ee2c3&amp;bg_color=171717&amp;force_username=true" width="360" alt="Codeforces statistics for marcus777" /></a> &nbsp;&nbsp;
   <a href="https://leetcode.com/u/Marcux777/"><img src="https://leetcard.jacoblin.cool/Marcux777?theme=dark&amp;font=Inter&amp;ext=heatmap" width="430" alt="LeetCode statistics and activity for Marcux777" /></a>
 </p>
 
